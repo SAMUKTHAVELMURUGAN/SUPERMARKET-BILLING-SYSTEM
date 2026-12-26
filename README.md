@@ -3,7 +3,7 @@
 **Course:** 26GE005 – Problem Solving Using C
 
 ## Project description
-A menu-driven C application that stores supermarket product records and generates customer bills using structures and file handling.
+A C mini project for managing supermarket products and generating customer bills using structures and file handling.
 
 ## Features
 - Add products with ID, name, price and stock quantity
